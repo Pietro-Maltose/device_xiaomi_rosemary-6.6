@@ -211,6 +211,3 @@ WIFI_HIDL_FEATURE_DUAL_INTERFACE := true
 
 # Inherit the proprietary files
 include vendor/xiaomi/rosemary/BoardConfigVendor.mk
-
-# Shinkai ROM version tag (Shinkai-Project_rosemary-6.6-...)
-SHINKAI_VERSION := $(CUSTOM_BUILD)-6.6-$(SHINKAI_PLATFORM_VERSION)-$(SHINKAI_BUILD_DATE)
